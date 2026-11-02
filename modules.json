@@ -1,0 +1,26 @@
+{
+  "modules": [
+    {
+      "id": "item-price-tooltip",
+      "name": "Item Price Tooltip",
+      "author": "ramiex",
+      "version": "1.0.0",
+      "description": "Market prices in SkyBlock item tooltips: BIN, Bazaar, NPC, Craft Cost, Real Money",
+      "chumu": ">=1.2.23",
+      "minecraft": "26.1.2",
+      "url": "https://github.com/Issi-Crashers/ChumuBase-Releases/releases/download/modules/item-price-tooltip-1.0.0-mc26.1.2.jar",
+      "sha256": "5f494d3108e07504ad3e5279a5a705d269635e5d5009466610317f6c11d52825"
+    },
+    {
+      "id": "config-gui",
+      "name": "Vigilance Config GUI",
+      "author": "ramiex",
+      "version": "1.0.0",
+      "description": "Skytils style config menu (Vigilance) for every Chumu setting",
+      "chumu": ">=1.2.23",
+      "minecraft": "26.1.2",
+      "url": "https://github.com/Issi-Crashers/ChumuBase-Releases/releases/download/modules/config-gui-1.0.0-mc26.1.2.jar",
+      "sha256": "029e69d3e7ce07ffd227f423eceac21e20f83082f6cf3e071b340233e3968797"
+    }
+  ]
+}
